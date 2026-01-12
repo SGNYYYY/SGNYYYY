@@ -14,6 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-![小上's GitHub stats](https://github-readme-stats.vercel.app/api?username=SGNYYYY)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SGNYYYY)
+![小上's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SGNYYYY)
+<!--![小上's GitHub stats](https://github-readme-stats.vercel.app/api?username=SGNYYYY)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SGNYYYY)-->
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SGNYYYY)
